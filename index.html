@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio Website</title>
+    
+
+    <style>
+        
+       html {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+
+        }
+      
+       nav a {
+  	font-size: 18px;
+   	margin-right: 10px;
+   	text-decoration: none;
+   	color:white;
+   	padding: 7px;       
+   	border-radius: 12px;        
+        
+	}
+
+  	nav ul {
+    	 list-style: none;
+   	 margin: 0;
+   	 padding: 0;
+    	 display: flex;     
+    	 justify-content: right; 
+
+	}
+
+	nav a:hover {
+           background-color: #2525a7;  
+	}
+
+        body {
+         background-color: #001B3A;
+         font-family: Verdana, sans-serif;
+         padding-top: 40px;
+         margin: 0;
+        }
+
+        nav {
+         width: 100%;
+	  position: fixed;
+          right: 1px;
+          top: 0;
+          background-color: #050515;
+          border-bottom: 1px solid #000000;
+          padding: 18px;
+          text-align: right;
+	        
+        }
+
+        h3 {
+         color: white;
+         position: fixed;
+         margin: 20px;
+         top: 0px;
+         padding: 0;
+         text-align: left;
+         font-size: 25px;
+	 
+        }
+
+        .section {
+          display: flex;
+          justify-content: space-between;
+          align-items: center;
+          padding: 28px;
+          margin-top: 35px;
+        }
+
+        .section .text-content {
+          max-width: 51%;
+        }
+
+        .title {
+          font-size: 20px;
+          color: white;
+        }
+
+        .subtitle {
+          font-size: 28px;
+          color: #bcdcff;
+          font-weight: bold;
+        }
+
+        .description {
+          font-size: 18px;
+          color: white;
+          line-height: 1.4;
+          margin-top: 10px;
+        }
+
+       
+        .action_btns button {
+          padding: 15px;
+          margin-right: 10px;
+          background-color: #121254;
+          color: white;
+          border: none;
+          border-radius: 12px;
+	  font-size:15px;
+            
+        }
+
+        .action_btns button:hover {
+          background-color: #2525a7;
+        }
+
+
+        img {
+         border-radius: 50%;
+         width: 390px;
+         height: 370px;
+        }
+
+        footer {
+          
+	 width: 100%;
+         margin: 0;
+	 padding-top: 78px;
+
+        }
+
+        .bottom-bar {
+         background: #050515;
+         text-align: center;
+         padding: 10px 0;
+         margin-top: 5px;
+
+        }
+
+        .bottom-bar p {
+         color: white;
+         margin: 0;
+         font-size: 12px;
+
+        }
+
+    </style>
+
+</head>
+<body>
+
+    <nav>
+       <ul>
+        <li><a href="index.html" title="Go to HomePage">Home</a>
+	 </li>
+
+	<li><a href="about.html" title="Go to About Me">About</a>
+	 </li>
+
+	<li><a href="myjourney.html" title="Go to My Journey">Journey</a>
+	 </li>
+
+	<li><a href="gallery.html" title="Go to My Gallery">Gallery</a>
+	 </li>
+
+	<li><a href="contact.html" title="Go to My Contact">Contact</a>
+	 </li>
+	
+	</ul>
+     </nav>
+
+  <h3>Faiq</h3>
+
+    <section class="section">
+        <div class="text-content">
+            <h2 class="title">Hello Everyone</h2>
+            <h2 class="subtitle">I'm Faiq</h2>
+            <p class="description">
+                I'm 20 years old and currently studying for a Diploma in Information Management at UiTM Kedah.I have a strong interest in IT and 		technology. I enjoy learning new skills and exploring opportunities to grow in the tech field.
+
+               </p>
+
+            <div class="action_btns">
+
+	      <a href="about.html" title="Go to About Me">
+                <button class="about.html">About Me</button>
+		</a>
+
+	      <a href="contact.html" title="Go to My Contact">
+                <button class="contact.html">Contact Information</button>
+		</a>
+
+
+            </div>
+        </div>
+
+        <div class="img">
+            <img src="gambarsaya.jpg" alt="My Profile">
+        </div>
+
+    </section>
+    <footer>
+
+        <div class="bottom-bar">
+           <p>&copy; 2025 Muhd Faiq. All rights reserved.</p>
+        </div>
+
+    </footer>
+    
+</body>
+</html>

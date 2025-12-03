@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio Website</title>
+
+    <style>
+
+        body {
+          background-color: #001B3A;
+          font-family: Verdana, sans-serif;
+          margin: 0;
+          padding-top: 80px;
+          color: white;
+       
+	}
+
+	 nav {
+          width: 100%;
+          position: fixed;
+          top: 0;
+	  right: 1px;
+          background-color: #050515;
+          border-bottom: 1px solid #000;
+          padding: 18px;
+          text-align: right;
+        }
+
+        nav a {
+  	 font-size: 18px;
+   	 margin-right: 10px;
+   	 text-decoration: none;
+   	 color:white;
+   	 padding: 7px;       
+   	 border-radius: 12px;        
+        
+	}
+
+  	nav ul {
+    	 list-style: none;
+   	 margin: 0;
+   	 padding: 0;
+    	 display: flex;     
+    	 justify-content: right; 
+
+	}
+
+        nav a:hover {
+         background-color: #2525a7;
+        }
+
+        h3 {
+         color: white;
+         position: fixed;
+         margin: 20px;
+         top: 0px;
+         padding: 0;
+         text-align: left;
+         font-size: 25px;
+        }
+
+	* {
+  	box-sizing: border-box;
+
+	}
+
+        .main {
+ 	 max-width: 1000px;
+ 	 margin: auto;
+	}
+
+	h2 {
+  	 font-size: 38px;
+  	 word-break: break-all;
+  
+	}
+        
+	.row {
+  	  margin: 10px -16px;
+	}
+
+	.row,
+	 .row > .column {
+  	 padding: 8px;
+	}
+
+
+	.column {
+  	 float: left;
+ 	 width: 33.33%;
+  	display: none; 
+	}
+
+	.row:after {
+  	 content: "";
+ 	 display: table;
+  	 clear: both;
+	}
+
+	.content {
+ 	 background-color: black;
+  	padding: 10px;
+	}
+
+	.content img {
+ 	 width: 100%;
+  	height: 220px;      
+  	object-fit: cover;  
+  	border-radius: 8px;
+	}
+
+
+	.show {
+  	 display: block;
+	}
+
+	.btn {
+  	 padding: 15px;
+  	 margin-right: 10px;
+  	 background-color: #121254;
+  	 color: white;
+ 	 border: none;
+ 	 border-radius: 12px; 
+ 	 font-size:15px;
+
+	}
+
+	.btn:hover {
+  	background-color: #2525a7;
+	}
+
+	.btn.active {
+  	 background-color: #121254;
+ 	 color: white;
+	}
+
+         footer {
+   	  margin-top: 100px;
+   	  width: 100%;
+	}
+
+ 	.bottom-bar {
+   	 background: #050515;
+    	 text-align: center;
+    	 padding: 10px 0;
+	}
+
+ 	.bottom-bar p {
+   	 margin: 0;
+    	 font-size: 12px;
+   	 color: white;
+	}
+
+    </style>
+</head>
+
+<body>
+
+     <nav>
+       <ul>
+        <li><a href="index.html" title="Go to HomePage">Home</a>
+	 </li>
+
+	<li><a href="about.html" title="Go to About Me">About</a>
+	 </li>
+
+	<li><a href="myjourney.html" title="Go to My Journey">Journey</a>
+	 </li>
+
+	<li><a href="gallery.html" title="Go to My Gallery">Gallery</a>
+	 </li>
+
+	<li><a href="contact.html" title="Go to My Contact">Contact</a>
+	 </li>
+
+	
+	</ul>
+     </nav>
+
+
+    <h3>Faiq</h3>
+
+<div class="main">
+
+<h1> Favourite Artists and Songs</h1>
+
+<div id="myBtn">
+  <button class="btn active" onclick="filterSelection('all')"> Show all</button>
+  <button class="btn" onclick="filterSelection('joji')"> Joji</button>
+  <button class="btn" onclick="filterSelection('adele')"> Adele</button>
+  <button class="btn" onclick="filterSelection('mariah')"> Mariah Carey</button>
+</div>
+
+<div class="row">
+  <div class="column joji">
+    <div class="content">
+      <img src="joji3.jpg" alt="joji" style="width:100%">
+      <h4>Slow Dancing in the Dark</h4>
+   <audio controls>
+    <source src="joji_dark.mp3" type="audio/mpeg">
+    </audio>
+    </div>
+  </div>
+
+  <div class="column joji">
+    <div class="content">
+    <img src="joji1.jpg" alt="joji" style="width:100%">
+      <h4>Glimpse of Us</h4>
+     <audio controls>
+      <source src="joji_ofus.mp3" type="audio/mpeg">
+     </audio>
+
+    </div>
+  </div>
+
+  <div class="column joji">
+    <div class="content">
+    <img src="joji2.png" alt="joji" style="width:100%">
+      <h4>Past Won't Leave My Bed</h4>
+    <audio controls>
+     <source src="joji_past.mp3" type="audio/mpeg">
+     </audio>
+    </div>
+  </div>
+  
+  <div class="column adele">
+    <div class="content">
+      <img src="adele.jpg" alt="adele" style="width:100%">
+      <h4>When We Were Young</h4>
+      <audio controls>
+      <source src="adele_when.mp3" type="audio/mpeg">
+     </audio>
+    </div>
+  </div>
+
+  <div class="column adele">
+    <div class="content">
+    <img src="adele2.jpg" alt="adele" style="width:100%">
+      <h4>Don’t You Remember</h4>
+      <audio controls>
+      <source src="adele_dont.mp3" type="audio/mpeg">
+     </audio>
+    </div>
+  </div>
+
+  <div class="column adele">
+    <div class="content">
+    <img src="adele6.jpg" alt="adele" style="width:100%">
+      <h4>Million Years Ago</h4>
+      <audio controls>
+       <source src="adele_million.mp3" type="audio/mpeg">
+       </audio>
+     </div>
+  </div>
+
+  <div class="column mariah">
+    <div class="content">
+      <img src="mariah.jpeg" alt="mariah" style="width:100%">
+      <h4>Hero</h4>
+      <audio controls>
+       <source src="mariah_hero.mp3" type="audio/mpeg">
+       </audio>
+    </div>
+  </div>
+
+  <div class="column mariah">
+    <div class="content">
+    <img src="mariah.jpg" alt="mariah" style="width:100%">
+      <h4>My All</h4>
+      <audio controls>
+       <source src="mariah_all.mp3" type="audio/mpeg">
+       </audio>
+
+    </div>
+  </div>
+
+  <div class="column mariah">
+    <div class="content">
+    <img src="mariah1.jpg" alt="mariah" style="width:100%">
+      <h4>Without You</h4>
+       <audio controls>
+       <source src="mariah_you.mp3" type="audio/mpeg">
+       </audio>
+
+    </div>
+  </div>
+
+</div>
+
+
+</div>
+
+<script>
+filterSelection("all")
+function filterSelection(c) {
+  var x, i;
+  x = document.getElementsByClassName("column");
+  if (c == "all") c = "";
+  for (i = 0; i < x.length; i++) {
+    w3RemoveClass(x[i], "show");
+    if (x[i].className.indexOf(c) > -1) w3AddClass(x[i], "show");
+  }
+}
+
+function w3AddClass(element, name) {
+  var i, arr1, arr2;
+  arr1 = element.className.split(" ");
+  arr2 = name.split(" ");
+  for (i = 0; i < arr2.length; i++) {
+    if (arr1.indexOf(arr2[i]) == -1) {element.className += " " + arr2[i];}
+  }
+}
+
+function w3RemoveClass(element, name) {
+  var i, arr1, arr2;
+  arr1 = element.className.split(" ");
+  arr2 = name.split(" ");
+  for (i = 0; i < arr2.length; i++) {
+    while (arr1.indexOf(arr2[i]) > -1) {
+      arr1.splice(arr1.indexOf(arr2[i]), 1);     
+    }
+  }
+  element.className = arr1.join(" ");
+}
+
+var btnContainer = document.getElementById("myBtnContainer");
+var btns = btnContainer.getElementsByClassName("btn");
+for (var i = 0; i < btns.length; i++) {
+  btns[i].addEventListener("click", function(){
+    var current = document.getElementsByClassName("active");
+    current[0].className = current[0].className.replace(" active", "");
+    this.className += " active";
+  });
+}
+</script>
+
+    <footer>
+        <div class="bottom-bar">
+          <p>&copy; 2025 Muhd Faiq. All rights reserved.</p>
+        </div>
+
+    </footer>
+
+</body>
+</html>
